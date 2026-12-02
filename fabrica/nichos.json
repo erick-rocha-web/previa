@@ -1,0 +1,247 @@
+{
+  "oficina": {
+    "categoria": "Oficina mecânica",
+    "schema": "AutoRepair",
+    "icone_tag": "wrench",
+    "titulo_a": "Seu carro em",
+    "titulo_b": "boas mãos.",
+    "sub": "Manutenção, revisão e reparos em {cidade}, com orçamento claro antes de começar o serviço.",
+    "cta": "Pedir orçamento no WhatsApp",
+    "wa_msg": "Olá! Vi o site e gostaria de um orçamento para o meu carro.",
+    "servicos_titulo": "O que fazemos pelo seu carro",
+    "servicos_lead": "Do barulho estranho à revisão completa: diagnóstico primeiro, orçamento depois.",
+    "servicos": [
+      {"t": "Revisão preventiva", "d": "Checagem completa para evitar surpresas na estrada.", "icone": "gauge"},
+      {"t": "Freios", "d": "Pastilhas, discos e fluido, com teste antes da entrega.", "icone": "disc"},
+      {"t": "Suspensão", "d": "Amortecedores, buchas e alinhamento do conjunto.", "icone": "car"},
+      {"t": "Troca de óleo e filtros", "d": "Óleo indicado para o seu motor e filtros novos.", "icone": "drop"},
+      {"t": "Parte elétrica", "d": "Bateria, alternador, partida e iluminação.", "icone": "battery"},
+      {"t": "Diagnóstico", "d": "Identificamos a causa antes de trocar qualquer peça.", "icone": "wrench"}
+    ],
+    "dif_titulo": "Transparência do orçamento à entrega",
+    "diferenciais": [
+      {"t": "Orçamento antes de começar", "d": "Você aprova o valor antes de qualquer serviço."},
+      {"t": "Explicação sem enrolação", "d": "Mostramos o que precisa ser feito e o que pode esperar."},
+      {"t": "Atendimento pelo WhatsApp", "d": "Tire dúvidas e acompanhe o serviço pelo celular."},
+      {"t": "Clientes satisfeitos", "d": "Avaliações reais no Google de quem já passou por aqui."}
+    ],
+    "faq": [
+      {"q": "Vocês fazem orçamento sem compromisso?", "a": "Sim. Traga o carro ou mande uma mensagem descrevendo o problema."},
+      {"q": "Preciso agendar?", "a": "Recomendamos agendar pelo WhatsApp para o seu carro ser atendido mais rápido."},
+      {"q": "Quais formas de pagamento vocês aceitam?", "a": "Fale com a gente pelo WhatsApp para saber as opções disponíveis."},
+      {"q": "Atendem todas as marcas?", "a": "Conte qual é o seu carro pelo WhatsApp que confirmamos na hora."}
+    ],
+    "final_titulo": "Barulho estranho ou revisão atrasada?",
+    "tema": {"bg": "#f6f5f2", "ink": "#17181c", "soft": "#555a64", "card": "#ffffff", "line": "#e6e3dc", "accent": "#f97316", "accent_ink": "#1b0e02", "hero1": "#111317", "hero2": "#262a31", "hero_ink": "#f6f5f2"}
+  },
+  "eletricista": {
+    "categoria": "Eletricista",
+    "schema": "Electrician",
+    "icone_tag": "bolt",
+    "titulo_a": "Instalações elétricas",
+    "titulo_b": "seguras e bem feitas.",
+    "sub": "Serviços elétricos residenciais e comerciais em {cidade}, com orçamento rápido pelo WhatsApp.",
+    "cta": "Pedir orçamento no WhatsApp",
+    "wa_msg": "Olá! Vi o site e gostaria de um orçamento de serviço elétrico.",
+    "servicos_titulo": "Serviços elétricos",
+    "servicos_lead": "Da tomada que não funciona à instalação completa.",
+    "servicos": [
+      {"t": "Instalações e reformas", "d": "Fiação, quadros e circuitos novos ou reformados.", "icone": "plug"},
+      {"t": "Quadro de distribuição", "d": "Troca e organização de disjuntores.", "icone": "square"},
+      {"t": "Iluminação", "d": "Luminárias, spots, refletores e fitas de LED.", "icone": "lamp"},
+      {"t": "Chuveiros e tomadas", "d": "Instalação e troca com a fiação adequada.", "icone": "bolt"},
+      {"t": "Manutenção", "d": "Curto-circuito, disjuntor desarmando e queda de energia.", "icone": "wrench"},
+      {"t": "Segurança elétrica", "d": "Revisão da instalação para evitar riscos.", "icone": "shield"}
+    ],
+    "dif_titulo": "Serviço limpo, seguro e combinado",
+    "diferenciais": [
+      {"t": "Orçamento antes do serviço", "d": "Você sabe o valor antes de começar."},
+      {"t": "Pontualidade", "d": "Chegamos no horário combinado."},
+      {"t": "Atendimento pelo WhatsApp", "d": "Mande uma foto do problema e receba uma orientação."},
+      {"t": "Clientes satisfeitos", "d": "Avaliações reais no Google de quem já contratou."}
+    ],
+    "faq": [
+      {"q": "Vocês atendem em casa?", "a": "Sim. Combine o dia e o horário pelo WhatsApp."},
+      {"q": "Fazem orçamento por foto?", "a": "Em muitos casos, sim. Mande fotos pelo WhatsApp que avaliamos."},
+      {"q": "Atendem empresas?", "a": "Fale com a gente pelo WhatsApp contando o que precisa."},
+      {"q": "Quais bairros vocês atendem?", "a": "Envie o seu endereço pelo WhatsApp que confirmamos."}
+    ],
+    "final_titulo": "Problema elétrico? A gente resolve.",
+    "tema": {"bg": "#f7f8fb", "ink": "#101828", "soft": "#4b5565", "card": "#ffffff", "line": "#e3e7ef", "accent": "#facc15", "accent_ink": "#1a1400", "hero1": "#0b1530", "hero2": "#17295a", "hero_ink": "#f7f8fb"}
+  },
+  "desentupidora": {
+    "categoria": "Desentupidora",
+    "schema": "Plumber",
+    "icone_tag": "drop",
+    "titulo_a": "Entupiu?",
+    "titulo_b": "A gente resolve.",
+    "sub": "Desentupimento de pias, ralos, vasos e esgoto em {cidade}. Chame pelo WhatsApp.",
+    "cta": "Chamar no WhatsApp",
+    "wa_msg": "Olá! Vi o site e preciso de um desentupimento.",
+    "servicos_titulo": "Serviços",
+    "servicos_lead": "Atendimento residencial e comercial.",
+    "servicos": [
+      {"t": "Pias e ralos", "d": "Cozinha, banheiro e área de serviço.", "icone": "drop"},
+      {"t": "Vasos sanitários", "d": "Desentupimento sem quebra sempre que possível.", "icone": "home"},
+      {"t": "Rede de esgoto", "d": "Tubulações e caixas de passagem.", "icone": "wrench"},
+      {"t": "Caixa de gordura", "d": "Limpeza e manutenção.", "icone": "shield"},
+      {"t": "Vazamentos", "d": "Localização e reparo.", "icone": "drop"},
+      {"t": "Atendimento comercial", "d": "Restaurantes, condomínios e empresas.", "icone": "calendar"}
+    ],
+    "dif_titulo": "Rápido, limpo e combinado",
+    "diferenciais": [
+      {"t": "Orçamento antes do serviço", "d": "Você sabe o valor antes de começar."},
+      {"t": "Serviço limpo", "d": "Cuidado com o seu espaço do começo ao fim."},
+      {"t": "Atendimento pelo WhatsApp", "d": "Explique o problema e combine o horário."},
+      {"t": "Clientes satisfeitos", "d": "Avaliações reais no Google."}
+    ],
+    "faq": [
+      {"q": "Quanto tempo demora o atendimento?", "a": "Depende da região e da agenda do dia. Chame no WhatsApp para saber."},
+      {"q": "Precisa quebrar o piso?", "a": "Na maioria dos casos, não. Avaliamos antes."},
+      {"q": "Atendem condomínios e empresas?", "a": "Sim, fale com a gente pelo WhatsApp."},
+      {"q": "Como é feito o orçamento?", "a": "Pelo WhatsApp ou no local, antes de qualquer serviço."}
+    ],
+    "final_titulo": "Entupiu agora? Fale com a gente.",
+    "tema": {"bg": "#f5f9fa", "ink": "#0b1f26", "soft": "#4a5d63", "card": "#ffffff", "line": "#dde8eb", "accent": "#22d3ee", "accent_ink": "#02161a", "hero1": "#062a33", "hero2": "#0d4352", "hero_ink": "#f2fbfd"}
+  },
+  "odonto": {
+    "categoria": "Clínica odontológica",
+    "schema": "Dentist",
+    "icone_tag": "tooth",
+    "titulo_a": "Cuidado com o seu sorriso,",
+    "titulo_b": "do jeito certo.",
+    "sub": "Atendimento odontológico em {cidade}. Agende sua avaliação pelo WhatsApp.",
+    "cta": "Agendar pelo WhatsApp",
+    "wa_msg": "Olá! Vi o site e gostaria de agendar uma avaliação.",
+    "servicos_titulo": "Tratamentos",
+    "servicos_lead": "Cada tratamento começa com uma avaliação feita com calma.",
+    "servicos": [
+      {"t": "Clínica geral", "d": "Consultas, avaliações e acompanhamento.", "icone": "tooth"},
+      {"t": "Limpeza e prevenção", "d": "Profilaxia e orientação de higiene.", "icone": "sparkle"},
+      {"t": "Restaurações", "d": "Tratamento de cáries e reconstruções.", "icone": "shield"},
+      {"t": "Clareamento", "d": "Indicado após avaliação profissional.", "icone": "smile"},
+      {"t": "Ortodontia", "d": "Aparelhos para alinhar os dentes.", "icone": "calendar"},
+      {"t": "Próteses e implantes", "d": "Reabilitação planejada caso a caso.", "icone": "heart"}
+    ],
+    "dif_titulo": "Uma clínica que explica antes de tratar",
+    "diferenciais": [
+      {"t": "Avaliação cuidadosa", "d": "Plano de tratamento explicado antes de começar."},
+      {"t": "Agendamento fácil", "d": "Marque e remarque pelo WhatsApp."},
+      {"t": "Ambiente acolhedor", "d": "Atendimento atencioso do começo ao fim."},
+      {"t": "Pacientes satisfeitos", "d": "Avaliações reais no Google."}
+    ],
+    "faq": [
+      {"q": "Como agendo uma consulta?", "a": "Pelo WhatsApp: informe o melhor dia e horário."},
+      {"q": "Vocês atendem convênio?", "a": "Pergunte pelo WhatsApp quais convênios são aceitos."},
+      {"q": "Atendem crianças?", "a": "Fale com a gente pelo WhatsApp para confirmar."},
+      {"q": "Quanto custa um tratamento?", "a": "O valor depende da avaliação clínica de cada caso."}
+    ],
+    "final_titulo": "Agende sua avaliação",
+    "tema": {"bg": "#ffffff", "ink": "#0f2e2b", "soft": "#4f6662", "card": "#f5fbfa", "line": "#dcefec", "accent": "#0d9488", "accent_ink": "#ffffff", "hero1": "#dff4f1", "hero2": "#f7fcfb", "hero_ink": "#0f2e2b"}
+  },
+  "estetica": {
+    "categoria": "Clínica de estética",
+    "schema": "BeautySalon",
+    "icone_tag": "sparkle",
+    "titulo_a": "Autoestima e bem-estar",
+    "titulo_b": "com cuidado de verdade.",
+    "sub": "Procedimentos estéticos em {cidade}. Agende sua avaliação pelo WhatsApp.",
+    "cta": "Agendar pelo WhatsApp",
+    "wa_msg": "Olá! Vi o site e gostaria de agendar uma avaliação.",
+    "servicos_titulo": "Procedimentos",
+    "servicos_lead": "Cada protocolo é indicado depois de uma avaliação.",
+    "servicos": [
+      {"t": "Limpeza de pele", "d": "Pele renovada e bem cuidada.", "icone": "sparkle"},
+      {"t": "Tratamentos faciais", "d": "Protocolos para cada tipo de pele.", "icone": "smile"},
+      {"t": "Tratamentos corporais", "d": "Cuidados para o corpo todo.", "icone": "heart"},
+      {"t": "Depilação", "d": "Opções para diferentes áreas.", "icone": "star"},
+      {"t": "Massagens", "d": "Relaxamento e bem-estar.", "icone": "drop"},
+      {"t": "Sobrancelhas", "d": "Design e cuidados.", "icone": "scissors"}
+    ],
+    "dif_titulo": "Atendimento pensado em você",
+    "diferenciais": [
+      {"t": "Avaliação personalizada", "d": "O protocolo certo para o seu objetivo."},
+      {"t": "Agendamento fácil", "d": "Marque pelo WhatsApp em poucos minutos."},
+      {"t": "Ambiente acolhedor", "d": "Conforto do começo ao fim."},
+      {"t": "Clientes satisfeitas", "d": "Avaliações reais no Google."}
+    ],
+    "faq": [
+      {"q": "Como agendo?", "a": "Pelo WhatsApp, escolhendo o melhor dia e horário."},
+      {"q": "Preciso de avaliação antes?", "a": "Sim, para indicar o procedimento mais adequado."},
+      {"q": "Quais formas de pagamento?", "a": "Pergunte pelo WhatsApp as opções disponíveis."},
+      {"q": "Quanto tempo dura cada sessão?", "a": "Depende do procedimento; informamos no agendamento."}
+    ],
+    "final_titulo": "Reserve o seu horário",
+    "tema": {"bg": "#fffaf8", "ink": "#3a1d22", "soft": "#6b5257", "card": "#ffffff", "line": "#f1e2de", "accent": "#be4b6e", "accent_ink": "#ffffff", "hero1": "#f6e6e1", "hero2": "#fdf7f5", "hero_ink": "#3a1d22"}
+  },
+  "barbearia": {
+    "categoria": "Barbearia",
+    "schema": "HairSalon",
+    "icone_tag": "scissors",
+    "titulo_a": "Corte, barba e",
+    "titulo_b": "estilo no ponto.",
+    "sub": "Barbearia em {cidade}. Agende seu horário pelo WhatsApp e evite fila.",
+    "cta": "Agendar pelo WhatsApp",
+    "wa_msg": "Olá! Vi o site e quero agendar um horário.",
+    "servicos_titulo": "Serviços",
+    "servicos_lead": "Do corte clássico ao degradê, com acabamento caprichado.",
+    "servicos": [
+      {"t": "Corte", "d": "Clássico, social ou degradê.", "icone": "scissors"},
+      {"t": "Barba", "d": "Modelagem e acabamento na navalha.", "icone": "star"},
+      {"t": "Corte + barba", "d": "O combo completo.", "icone": "sparkle"},
+      {"t": "Sobrancelha", "d": "Acabamento discreto.", "icone": "smile"},
+      {"t": "Pigmentação", "d": "Para disfarçar falhas.", "icone": "drop"},
+      {"t": "Infantil", "d": "Corte para os pequenos.", "icone": "heart"}
+    ],
+    "dif_titulo": "Seu horário, sem espera",
+    "diferenciais": [
+      {"t": "Agendamento pelo WhatsApp", "d": "Escolha o horário e chegue na hora."},
+      {"t": "Ambiente confortável", "d": "Um lugar para relaxar enquanto se cuida."},
+      {"t": "Acabamento caprichado", "d": "Cada detalhe do corte e da barba."},
+      {"t": "Clientes satisfeitos", "d": "Avaliações reais no Google."}
+    ],
+    "faq": [
+      {"q": "Precisa agendar?", "a": "Recomendamos agendar pelo WhatsApp para não esperar."},
+      {"q": "Quais formas de pagamento?", "a": "Pergunte pelo WhatsApp as opções disponíveis."},
+      {"q": "Atendem crianças?", "a": "Fale com a gente pelo WhatsApp para confirmar."},
+      {"q": "Quanto custa?", "a": "Consulte a tabela atualizada pelo WhatsApp."}
+    ],
+    "final_titulo": "Garanta o seu horário",
+    "tema": {"bg": "#f7f4ee", "ink": "#1c1812", "soft": "#5c564b", "card": "#ffffff", "line": "#e7e0d3", "accent": "#c9a227", "accent_ink": "#1a1200", "hero1": "#0d0d0d", "hero2": "#231d15", "hero_ink": "#f3ece0"}
+  },
+  "salao": {
+    "categoria": "Salão de beleza",
+    "schema": "BeautySalon",
+    "icone_tag": "sparkle",
+    "titulo_a": "Cabelo, unhas e",
+    "titulo_b": "beleza em um só lugar.",
+    "sub": "Salão de beleza em {cidade}. Agende seu horário pelo WhatsApp.",
+    "cta": "Agendar pelo WhatsApp",
+    "wa_msg": "Olá! Vi o site e quero agendar um horário.",
+    "servicos_titulo": "Serviços",
+    "servicos_lead": "Cuidado completo, com hora marcada.",
+    "servicos": [
+      {"t": "Corte e escova", "d": "Para o dia a dia ou ocasiões especiais.", "icone": "scissors"},
+      {"t": "Coloração", "d": "Tintura, mechas e luzes.", "icone": "drop"},
+      {"t": "Tratamentos capilares", "d": "Hidratação, nutrição e reconstrução.", "icone": "sparkle"},
+      {"t": "Unhas", "d": "Manicure e pedicure.", "icone": "star"},
+      {"t": "Sobrancelhas", "d": "Design e cuidados.", "icone": "smile"},
+      {"t": "Maquiagem", "d": "Para eventos e produções.", "icone": "heart"}
+    ],
+    "dif_titulo": "Beleza com hora marcada",
+    "diferenciais": [
+      {"t": "Agendamento pelo WhatsApp", "d": "Escolha o horário e chegue na hora."},
+      {"t": "Atendimento atencioso", "d": "O resultado que você quer, conversado antes."},
+      {"t": "Ambiente acolhedor", "d": "Um momento só seu."},
+      {"t": "Clientes satisfeitas", "d": "Avaliações reais no Google."}
+    ],
+    "faq": [
+      {"q": "Precisa agendar?", "a": "Recomendamos agendar pelo WhatsApp."},
+      {"q": "Quais formas de pagamento?", "a": "Pergunte pelo WhatsApp as opções disponíveis."},
+      {"q": "Fazem penteado para festas?", "a": "Fale com a gente pelo WhatsApp para combinar."},
+      {"q": "Quanto custa?", "a": "Consulte a tabela atualizada pelo WhatsApp."}
+    ],
+    "final_titulo": "Reserve o seu horário",
+    "tema": {"bg": "#fcf9fc", "ink": "#2a1630", "soft": "#5f4f63", "card": "#ffffff", "line": "#eee3ef", "accent": "#d946ef", "accent_ink": "#ffffff", "hero1": "#2a1630", "hero2": "#4a2550", "hero_ink": "#fbf4fc"}
+  }
+}
