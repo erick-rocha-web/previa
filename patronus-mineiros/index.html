@@ -143,7 +143,7 @@ document.querySelectorAll('.livro').forEach(b=>b.addEventListener('click',()=>{d
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
   gsap.registerPlugin(ScrollTrigger);
   gsap.from('.hero h1',{y:40,opacity:0,duration:1,ease:'power3.out',delay:.2});
-  gsap.from('.livro',{y:120,duration:.7,ease:'back.out(1.4)',stagger:.1,scrollTrigger:{trigger:'.estante',start:'top 75%'}});
+  gsap.from('.livros',{y:60,opacity:0,duration:.8,ease:'power2.out',scrollTrigger:{trigger:'.estante',start:'top 80%'}});
 }
 </script>
 </body>
