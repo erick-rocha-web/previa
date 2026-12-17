@@ -53,14 +53,15 @@ nav .btn{padding:10px 14px;font-size:14px}
 .rx-l{display:flex;align-items:baseline;gap:10px;min-height:42px}
 .rx-rot{font-size:12px;font-weight:600;color:#6a7075;flex:none}
 .rx-simb{font:400 34px/1 Georgia,serif;color:#202326;flex:none;width:22px}
-.mao{font:400 34px/1.1 'Reenie Beanie',cursive;color:var(--caneta);white-space:nowrap}
-.rx-ass{display:flex;justify-content:space-between;align-items:flex-end;margin-top:14px;gap:10px}
+.mao{font:400 40px/1.05 'Reenie Beanie',cursive;color:var(--caneta);white-space:nowrap}
+.rx-ass{display:flex;justify-content:space-between;align-items:flex-end;margin-top:6px;gap:10px}
 .rx-ass .data{font-size:12px;color:#6a7075}
-.rx-ass .data .mao{font-size:28px;display:block}
+.rx-ass .data .mao{font-size:32px;display:block}
 .assinatura{width:150px;border-bottom:1px solid #202326;text-align:center;font-size:11px;color:#6a7075;padding-top:2px}
 .assinatura svg{width:140px;height:46px;display:block;margin:0 auto -4px}
 .assinatura path{fill:none;stroke:var(--caneta);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-.carimbo{position:absolute;right:22px;top:46%;width:150px;padding:10px 8px;border:3px double var(--caneta);border-radius:10px;color:var(--caneta);text-align:center;transform:rotate(-11deg);opacity:.86;mix-blend-mode:multiply;
+.rx-car{display:flex;justify-content:center;padding:10px 0 2px}
+.carimbo{position:relative;width:170px;padding:10px 8px;border:3px double var(--caneta);border-radius:10px;color:var(--caneta);text-align:center;transform:rotate(-11deg);opacity:.86;mix-blend-mode:multiply;
   font:800 13px/1.15 'Big Shoulders Display';letter-spacing:.12em;text-transform:uppercase;
   -webkit-mask:radial-gradient(circle at 30% 40%,#000 0 60%,rgba(0,0,0,.75) 61% 100%);mask:radial-gradient(circle at 30% 40%,#000 0 60%,rgba(0,0,0,.75) 61% 100%)}
 .carimbo b{display:block;font:900 42px/1 'Big Shoulders Display';letter-spacing:.02em}
@@ -121,8 +122,8 @@ footer{padding:28px 5vw 70px;color:var(--cinza);font-size:14px;border-top:1px so
   .receita{padding:20px 18px 24px}
   .rx-marca{font-size:25px}
   .rx-dados{font-size:10.5px}
-  .mao{font-size:29px}
-  .carimbo{width:128px;right:12px}
+  .mao{font-size:34px}
+  .carimbo{width:150px}
   .carimbo b{font-size:36px}
   .acoes .btn{flex:1 1 100%}
 }
@@ -159,6 +160,7 @@ footer{padding:28px 5vw 70px;color:var(--cinza);font-size:14px;border-top:1px so
       <div class="rx-l"><span class="rx-simb"></span><span class="mao">Sobrancelha pra fechar</span></div>
       <div class="rx-l"><span class="rx-rot">Uso:</span><span class="mao">repetir a cada 15 dias</span></div>
     </div>
+    <div class="rx-car"><div class="carimbo" id="carimbo">Nota<b>5,0</b>728 avaliações<br>no Google</div></div>
     <div class="rx-ass">
       <div class="data">Chapadão do Sul,<span class="mao" id="hoje">segunda a sábado</span></div>
       <div class="assinatura">
@@ -166,7 +168,6 @@ footer{padding:28px 5vw 70px;color:var(--cinza);font-size:14px;border-top:1px so
         Dr. Navalha
       </div>
     </div>
-    <div class="carimbo" id="carimbo">Nota<b>5,0</b>728 avaliações no Google</div>
   </div>
 </header>
 
