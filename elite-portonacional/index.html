@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Elite Barbearia · Porto Nacional</title>
+<meta name="description" content="Elite Barbearia, na Av. Luís Leite Ribeiro, 927, St. Aeroporto, Porto Nacional – TO. Nota 4,9 com 126 avaliações no Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#0d0d0d;--fg:#ffffff;--acc:#ff7a1a;--onacc:#0d0d0d;--muted:#b5b5b5;--navbg:rgba(13,13,13,.95);--hover:rgba(255,255,255,.08);--pill:rgba(255,255,255,.08);--fb:'Work Sans';--logof:900 20px/1 'Unbounded';--logols:.08em;--titf:900 clamp(32px,4.4vw,54px)/1.05 'Unbounded';--grpf:700 18px/1.2 'Unbounded';--r:0;--r2:0;--bg2:#f4f4f2;--fg2:#0d0d0d;--muted2:#5a5a5a;--line2:#dcdcd8;--hover2:#e9e9e6;--agbg:#0d0d0d;--agfg:#fff;--bg3:#161616;--fg3:#fff;--muted3:#c4c4c4;--line3:rgba(255,255,255,.25);--bg4:#1e1e1e;--fg4:#fff;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:400 17px/1.6 var(--fb),system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+.ico{width:1.1em;height:1.1em;vertical-align:-.18em}
+.previa{position:fixed;inset:auto 0 0 0;z-index:60;background:var(--acc);color:var(--onacc);font:700 13px/1 var(--fb);padding:9px 14px;text-align:center}
+nav{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;transition:background .3s}
+nav.solido{background:var(--navbg)}
+.logo{text-decoration:none;font:var(--logof);letter-spacing:var(--logols,0)}
+.btn{display:inline-flex;gap:.5em;align-items:center;justify-content:center;font:700 15px/1 var(--fb);text-decoration:none;padding:15px 22px;border-radius:var(--r);border:1.5px solid currentColor;transition:background .2s,color .2s,opacity .2s}
+.btn.cheio{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
+.btn.cheio:hover{opacity:.88}
+.btn:not(.cheio):hover{background:var(--hover)}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+nav .btn{padding:10px 15px;font-size:14px}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:100px 5vw 90px;overflow:hidden}
+.hero>.conteudo{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.hero .sub{max-width:40ch;font-size:18px;color:var(--muted);margin:8px 0 16px}
+.status{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;padding:8px 14px;border-radius:40px;background:var(--pill)}
+.status i{width:9px;height:9px;border-radius:50%;background:#8b929c}
+.status.aberto i{background:#3fcf74;box-shadow:0 0 0 4px rgba(63,207,116,.2)}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;justify-content:center}
+.titulo{font:var(--titf);letter-spacing:var(--titls,0)}
+.servicos{background:var(--bg2);color:var(--fg2);padding:96px 5vw 90px}
+.servicos .intro{max-width:56ch;margin:12px 0 40px;color:var(--muted2)}
+.grupos{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:28px 4vw}
+.grupo h3{font:var(--grpf);padding-bottom:12px;border-bottom:2px solid currentColor;margin-bottom:2px}
+.grupo a{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:12px 2px;border-bottom:1px solid var(--line2);text-decoration:none}
+.grupo a small{display:block;color:var(--muted2);font-size:13px}
+.grupo a b{font-weight:700;white-space:nowrap}
+.grupo a:hover{background:var(--hover2)}
+.tabela2{width:100%;border-collapse:collapse}
+.tabela2 th{font:700 13px/1 var(--fb);text-align:right;padding:0 0 10px;color:var(--muted2)}
+.tabela2 th:first-child{text-align:left}
+.tabela2 td{padding:12px 0;border-bottom:1px solid var(--line2)}
+.tabela2 td+td{text-align:right;font-weight:700;white-space:nowrap;padding-left:14px}
+.tabela2 a{text-decoration:none}
+.nota{margin-top:28px;color:var(--muted2);font-size:15px}
+.agenda{margin-top:38px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;padding:22px 24px;background:var(--agbg);color:var(--agfg);border-radius:var(--r2)}
+.agenda p{flex:1 1 280px}
+.espaco{display:grid;grid-template-columns:1fr 1fr;background:var(--bg3);color:var(--fg3)}
+.espaco figure{position:relative;min-height:480px}
+.espaco img{width:100%;height:100%;object-fit:cover;display:block}
+.espaco figcaption{position:absolute;left:14px;bottom:14px;font-size:13px;background:rgba(0,0,0,.62);color:#fff;padding:6px 10px;border-radius:20px}
+.espaco .texto{padding:70px 5vw;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.espaco .texto p{max-width:44ch;color:var(--muted3)}
+.espaco ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.espaco li{border:1px solid var(--line3);padding:6px 12px;border-radius:30px;font-size:14px}
+.falam{padding:90px 5vw;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px 5vw;background:var(--bg4);color:var(--fg4)}
+.falam h2{grid-column:1/-1}
+.falam blockquote{font:600 clamp(19px,1.9vw,23px)/1.45 var(--fb);border-left:3px solid var(--acc);padding-left:20px}
+.falam cite{display:block;margin-top:10px;font:400 14px/1 var(--fb);opacity:.7;font-style:normal}
+.visita{padding:90px 5vw 120px;display:grid;grid-template-columns:1fr 1fr;gap:5vw;background:var(--bg)}
+.visita .end{font-size:20px;margin:16px 0 18px}
+.visita table{width:100%;border-collapse:collapse;margin-top:12px}
+.visita td{padding:13px 0;border-bottom:1px solid var(--line)}
+.visita td:last-child{text-align:right;font-weight:700}
+.visita .acoes{justify-content:flex-start}
+footer{padding:26px 5vw 70px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media (max-width:860px){.espaco,.visita{grid-template-columns:1fr}.espaco figure{min-height:380px}}
+@media (max-width:520px){.acoes .btn{flex:1 1 100%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.corte{position:relative;font:900 clamp(78px,17vw,230px)/1 'Unbounded';letter-spacing:.02em;margin-bottom:10px}.corte span{display:block}
+.borrado{color:#3a3a3a;filter:blur(7px)}.nitido{position:absolute;inset:0;color:#fff;clip-path:inset(0 100% 0 0)}
+.corte i{position:absolute;top:-6%;bottom:-6%;left:0;width:3px;background:#fff;box-shadow:0 0 18px 4px rgba(255,122,26,.9);opacity:0}
+.el-sub{font:700 13px/1 'Unbounded';letter-spacing:.4em;text-transform:uppercase;color:var(--acc);margin:6px 0 16px}</style>
+</head>
+<body>
+<nav id="nav"><a class="logo" href="#topo">ELITE</a><a class="btn" href="https://wa.me/5563984395191?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Elite%20Barbearia%20e%20quero%20agendar%20um%20hor%C3%A1rio."><svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.3.6 4.5 1.8 6.4L3 29l7-1.8c1.8 1 3.9 1.5 6 1.5 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.3 10 10.1 5.3 16 5.3s10.7 4.7 10.7 10.5S21.9 26.4 16 26.4zm5.9-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg> Agendar</a></nav>
+<header class="hero" id="topo">
+
+<div class="conteudo">
+<h1 class="sr">Elite Barbearia</h1>
+<div class="corte" aria-hidden="true"><span class="borrado">ELITE</span><span class="nitido" id="nitido">ELITE</span><i id="navalha"></i></div><p class="el-sub">Barbearia · Porto Nacional</p>
+<p class="sub">Barbearia no Setor Aeroporto, em Porto Nacional, com cadeira-carrinho pras crianças. Nota 4,9 com 126 avaliações no Google.</p>
+<p class="status" id="status"><i></i><span>Segunda a sábado</span></p>
+<div class="acoes"><a class="btn cheio" href="https://wa.me/5563984395191?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Elite%20Barbearia%20e%20quero%20agendar%20um%20hor%C3%A1rio."><svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.3.6 4.5 1.8 6.4L3 29l7-1.8c1.8 1 3.9 1.5 6 1.5 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.3 10 10.1 5.3 16 5.3s10.7 4.7 10.7 10.5S21.9 26.4 16 26.4zm5.9-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg> Agendar pelo WhatsApp</a><a class="btn" href="#servicos">Ver os serviços</a></div>
+</div>
+</header>
+<section class="servicos" id="servicos">
+<h2 class="titulo">Serviços</h2>
+<p class="intro">Toque no serviço e a mensagem pro WhatsApp já vai pronta, é só dizer o dia e o horário.</p>
+<div class="grupos"><div class="grupo"><h3>Cabelo</h3><a href="https://wa.me/5563984395191?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Elite%20Barbearia%20e%20quero%20agendar%3A%20Corte."><span>Corte</span><b></b></a><a href="https://wa.me/5563984395191?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Elite%20Barbearia%20e%20quero%20agendar%3A%20Corte%20infantil."><span>Corte infantil<small>Na cadeira-carrinho</small></span><b></b></a><a href="https://wa.me/5563984395191?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Elite%20Barbearia%20e%20quero%20agendar%3A%20Acabamento."><span>Acabamento</span><b></b></a></div><div class="grupo"><h3>Barba</h3><a href="https://wa.me/5563984395191?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Elite%20Barbearia%20e%20quero%20agendar%3A%20Barba."><span>Barba</span><b></b></a><a href="https://wa.me/5563984395191?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Elite%20Barbearia%20e%20quero%20agendar%3A%20Corte%20e%20barba."><span>Corte e barba</span><b></b></a><a href="https://wa.me/5563984395191?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Elite%20Barbearia%20e%20quero%20agendar%3A%20Sobrancelha."><span>Sobrancelha</span><b></b></a></div></div>
+
+
+</section>
+<section class="espaco">
+<div class="texto"><h2 class="titulo">O salão</h2><p>Parede preta, piso claro, luminárias pretas com luz laranja por dentro e, no canto, a cadeira em forma de carrinho branco pros pequenos.</p><ul><li>Cadeira-carrinho infantil</li><li>Segunda a sábado</li></ul></div>
+<figure><img src="elite-salao.jpg" alt="Salão da Elite Barbearia com parede preta, cadeiras de barbeiro pretas, luminárias pendentes e uma cadeira infantil em forma de carrinho branco" loading="lazy"><figcaption>A cadeira-carrinho e o salão</figcaption></figure>
+</section>
+<section class="falam"><h2 class="titulo">4,9 no Google</h2><blockquote>“Sou de BH e cortei neste lugar hoje. Extremamente satisfeito!”<cite>Cliente, no Google</cite></blockquote><blockquote>“Corte infantil realizado da maneira que solicitei. Super indico.”<cite>Cliente, no Google</cite></blockquote></section>
+<section class="visita" id="visita">
+<div><h2 class="titulo">Endereço</h2><p class="end">Av. Luís Leite Ribeiro, 927<br>Setor Aeroporto, Porto Nacional – TO</p>
+<div class="acoes"><a class="btn cheio" href="https://wa.me/5563984395191?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Elite%20Barbearia%20e%20quero%20agendar%20um%20hor%C3%A1rio."><svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.3.6 4.5 1.8 6.4L3 29l7-1.8c1.8 1 3.9 1.5 6 1.5 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.3 10 10.1 5.3 16 5.3s10.7 4.7 10.7 10.5S21.9 26.4 16 26.4zm5.9-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg> (63) 98439-5191</a><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Elite%20Barbearia%2C%20Av.%20Lu%C3%ADs%20Leite%20Ribeiro%20927%2C%20Porto%20Nacional%20TO" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> Como chegar</a></div></div>
+<div><h2 class="titulo">Horário</h2><table aria-label="Horário de funcionamento"><tr><td>Segunda a sexta</td><td>9h às 19h</td></tr><tr><td>Sábado</td><td>9h às 17h</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table></div>
+</section>
+<footer>Elite Barbearia, Porto Nacional – TO</footer>
+<div class="previa">Prévia feita para a Elite Barbearia, ainda não publicada</div>
+<script>
+(function(){try{
+ var H=[null, [540, 1140], [540, 1140], [540, 1140], [540, 1140], [540, 1140], [540, 1020]],tz="America/Araguaina";var d=new Date(new Date().toLocaleString('en-US',{timeZone:tz}));var dia=d.getDay(),m=d.getHours()*60+d.getMinutes();
+ var f=function(x){var h=Math.floor(x/60),mi=x%60;return h+'h'+(mi?String(mi).padStart(2,'0'):'')};
+ var nomes=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+ var s=document.getElementById('status'),t=s.querySelector('span'),hoje=H[dia];
+ if(hoje&&m>=hoje[0]&&m<hoje[1]){s.classList.add('aberto');t.textContent='Aberto agora, até as '+f(hoje[1]);return;}
+ if(hoje&&m<hoje[0]){t.textContent='Abre hoje às '+f(hoje[0]);return;}
+ for(var k=1;k<=7;k++){var j=(dia+k)%7;if(H[j]){t.textContent='Fechado agora. Abre '+(k==1?'amanhã':nomes[j])+' às '+f(H[j][0]);return;}}
+}catch(e){}})();
+var nav=document.getElementById('nav');addEventListener('scroll',function(){nav.classList.toggle('solido',scrollY>40)},{passive:true});
+</script>
+
+<script>(function(){var n=document.getElementById('nitido'),v=document.getElementById('navalha');if(matchMedia('(prefers-reduced-motion: reduce)').matches){n.style.clipPath='none';return;}
+var t0=null,dur=1300;function q(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/dur),e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2;n.style.clipPath='inset(0 '+(100-e*100)+'% 0 0)';v.style.left=(e*100)+'%';v.style.opacity=p<1?1:0;if(p<1)requestAnimationFrame(q)}setTimeout(function(){requestAnimationFrame(q)},500);})();</script>
+</body>
+</html>
