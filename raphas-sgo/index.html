@@ -226,8 +226,8 @@ const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.class
     o.fillStyle='#000';o.textBaseline='alphabetic';o.fillText(txt,(W-w)/2,H*0.5+fs*0.36);
     const data=o.getImageData(0,0,W,H).data;const passo=W<600?2.2:2.6;fios=[];let seed=11;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;
     for(let y=0;y<H;y+=passo){for(let x=0;x<W;x+=passo){
-      const jx=x+(rnd()-.5)*passo,jy=y+(rnd()-.5)*passo;const i=((Math.round(jy)*W+Math.round(jx))*4)+3;
-      if(jx<0||jy<0||jx>=W||jy>=H||data[i]<128)continue;
+      const jx=x+(rnd()-.5)*passo,jy=y+(rnd()-.5)*passo;const rx=Math.round(jx),ry=Math.round(jy);
+      if(rx<0||ry<0||rx>=W||ry>=H)continue;const i=((ry*W+rx)*4)+3;if(!(data[i]>127))continue;
       const L=fs*(0.05+rnd()*0.07),a=-Math.PI/2+(rnd()-.5)*0.9,curva=(rnd()-.5)*L*0.6;
       let c=Math.floor(rnd()*4);if(rnd()<0.07)c=4;
       fios.push({x:jx,y:jy+L*0.5,L,a,curva,c,t0:(1-jy/H)*0.55+rnd()*0.25});
