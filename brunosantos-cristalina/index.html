@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Barbearia Bruno Santos · Cristalina</title>
+<meta name="description" content="Barbearia Bruno Santos, na Av. Caiapós, Qd. 73, Lt. 39, Lustosa, Cristalina – GO. Nota 4,8 com 189 avaliações no Google. Agende pelo AppBarber.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Albert+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#151413;--fg:#f6f1ea;--acc:#e8742a;--onacc:#151413;--muted:#cfc6ba;--navbg:rgba(21,20,19,.95);--hover:rgba(255,255,255,.08);--pill:rgba(255,255,255,.08);--fb:'Albert Sans';--logof:400 22px/1 'Shrikhand';--titf:400 clamp(36px,4.8vw,58px)/1.05 'Shrikhand';--grpf:700 19px/1.2 'Albert Sans';--r:30px;--r2:14px;--bg2:#f6f1ea;--fg2:#1c1a18;--muted2:#6a6158;--line2:#e0d7cb;--hover2:#efe6da;--agbg:#6b4026;--agfg:#fff;--bg3:#6b4026;--fg3:#f6f1ea;--muted3:#ecdccb;--line3:rgba(255,255,255,.3);--bg4:#1f1d1b;--fg4:#f6f1ea;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:400 17px/1.6 var(--fb),system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+.ico{width:1.1em;height:1.1em;vertical-align:-.18em}
+.previa{position:fixed;inset:auto 0 0 0;z-index:60;background:var(--acc);color:var(--onacc);font:700 13px/1 var(--fb);padding:9px 14px;text-align:center}
+nav{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;transition:background .3s}
+nav.solido{background:var(--navbg)}
+.logo{text-decoration:none;font:var(--logof);letter-spacing:var(--logols,0)}
+.btn{display:inline-flex;gap:.5em;align-items:center;justify-content:center;font:700 15px/1 var(--fb);text-decoration:none;padding:15px 22px;border-radius:var(--r);border:1.5px solid currentColor;transition:background .2s,color .2s,opacity .2s}
+.btn.cheio{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
+.btn.cheio:hover{opacity:.88}
+.btn:not(.cheio):hover{background:var(--hover)}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+nav .btn{padding:10px 15px;font-size:14px}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:100px 5vw 90px;overflow:hidden}
+.hero>.conteudo{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.hero .sub{max-width:40ch;font-size:18px;color:var(--muted);margin:8px 0 16px}
+.status{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;padding:8px 14px;border-radius:40px;background:var(--pill)}
+.status i{width:9px;height:9px;border-radius:50%;background:#8b929c}
+.status.aberto i{background:#3fcf74;box-shadow:0 0 0 4px rgba(63,207,116,.2)}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;justify-content:center}
+.titulo{font:var(--titf);letter-spacing:var(--titls,0)}
+.servicos{background:var(--bg2);color:var(--fg2);padding:96px 5vw 90px}
+.servicos .intro{max-width:56ch;margin:12px 0 40px;color:var(--muted2)}
+.grupos{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:28px 4vw}
+.grupo h3{font:var(--grpf);padding-bottom:12px;border-bottom:2px solid currentColor;margin-bottom:2px}
+.grupo a{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:12px 2px;border-bottom:1px solid var(--line2);text-decoration:none}
+.grupo a small{display:block;color:var(--muted2);font-size:13px}
+.grupo a b{font-weight:700;white-space:nowrap}
+.grupo a:hover{background:var(--hover2)}
+.tabela2{width:100%;border-collapse:collapse}
+.tabela2 th{font:700 13px/1 var(--fb);text-align:right;padding:0 0 10px;color:var(--muted2)}
+.tabela2 th:first-child{text-align:left}
+.tabela2 td{padding:12px 0;border-bottom:1px solid var(--line2)}
+.tabela2 td+td{text-align:right;font-weight:700;white-space:nowrap;padding-left:14px}
+.tabela2 a{text-decoration:none}
+.nota{margin-top:28px;color:var(--muted2);font-size:15px}
+.agenda{margin-top:38px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;padding:22px 24px;background:var(--agbg);color:var(--agfg);border-radius:var(--r2)}
+.agenda p{flex:1 1 280px}
+.espaco{display:grid;grid-template-columns:1fr 1fr;background:var(--bg3);color:var(--fg3)}
+.espaco figure{position:relative;min-height:480px}
+.espaco img{width:100%;height:100%;object-fit:cover;display:block}
+.espaco figcaption{position:absolute;left:14px;bottom:14px;font-size:13px;background:rgba(0,0,0,.62);color:#fff;padding:6px 10px;border-radius:20px}
+.espaco .texto{padding:70px 5vw;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.espaco .texto p{max-width:44ch;color:var(--muted3)}
+.espaco ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.espaco li{border:1px solid var(--line3);padding:6px 12px;border-radius:30px;font-size:14px}
+.falam{padding:90px 5vw;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px 5vw;background:var(--bg4);color:var(--fg4)}
+.falam h2{grid-column:1/-1}
+.falam blockquote{font:600 clamp(19px,1.9vw,23px)/1.45 var(--fb);border-left:3px solid var(--acc);padding-left:20px}
+.falam cite{display:block;margin-top:10px;font:400 14px/1 var(--fb);opacity:.7;font-style:normal}
+.visita{padding:90px 5vw 120px;display:grid;grid-template-columns:1fr 1fr;gap:5vw;background:var(--bg)}
+.visita .end{font-size:20px;margin:16px 0 18px}
+.visita table{width:100%;border-collapse:collapse;margin-top:12px}
+.visita td{padding:13px 0;border-bottom:1px solid var(--line)}
+.visita td:last-child{text-align:right;font-weight:700}
+.visita .acoes{justify-content:flex-start}
+footer{padding:26px 5vw 70px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media (max-width:860px){.espaco,.visita{grid-template-columns:1fr}.espaco figure{min-height:380px}}
+@media (max-width:520px){.acoes .btn{flex:1 1 100%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.toca{position:relative;width:min(340px,72vw);aspect-ratio:1.18;margin-bottom:14px}
+.disco{position:absolute;left:0;top:0;width:85%;height:auto;animation:gira 3.6s linear infinite;filter:drop-shadow(0 20px 30px rgba(0,0,0,.6))}
+@keyframes gira{to{transform:rotate(360deg)}}
+.braco{position:absolute;right:0;top:-4%;width:20%;height:auto;transform-origin:66% 8%;transform:rotate(-28deg);animation:desce-braco 1.2s cubic-bezier(.4,0,.2,1) .5s forwards}
+@keyframes desce-braco{to{transform:rotate(8deg)}}
+.bs-nome{font:400 clamp(36px,6.4vw,72px)/1.05 'Shrikhand';color:var(--fg)}</style>
+</head>
+<body>
+<nav id="nav"><a class="logo" href="#topo">Bruno Santos</a><a class="btn" href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%20um%20hor%C3%A1rio."><svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.3.6 4.5 1.8 6.4L3 29l7-1.8c1.8 1 3.9 1.5 6 1.5 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.3 10 10.1 5.3 16 5.3s10.7 4.7 10.7 10.5S21.9 26.4 16 26.4zm5.9-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg> Agendar</a></nav>
+<header class="hero" id="topo">
+
+<div class="conteudo">
+<h1 class="sr">Barbearia Bruno Santos</h1>
+<div class="toca" aria-hidden="true"><svg class="disco" viewBox="0 0 200 200"><circle cx="100" cy="100" r="98" fill="#0b0b0b"/><g fill="none" stroke="#262626" stroke-width=".8"><circle cx="100" cy="100" r="90"/><circle cx="100" cy="100" r="84"/><circle cx="100" cy="100" r="78"/><circle cx="100" cy="100" r="72"/><circle cx="100" cy="100" r="66"/><circle cx="100" cy="100" r="60"/><circle cx="100" cy="100" r="54"/><circle cx="100" cy="100" r="48"/><circle cx="100" cy="100" r="42"/></g><path d="M30 60 A80 80 0 0 1 80 22" stroke="rgba(255,255,255,.12)" stroke-width="10" fill="none"/><circle cx="100" cy="100" r="34" fill="#e8742a"/><circle cx="100" cy="100" r="30" fill="none" stroke="#f2b630" stroke-width="1.5"/><text x="100" y="96" text-anchor="middle" font-family="Shrikhand" font-size="12" fill="#151413">Bruno</text><text x="100" y="111" text-anchor="middle" font-family="Shrikhand" font-size="12" fill="#151413">Santos</text><circle cx="100" cy="100" r="3" fill="#151413"/></svg><svg class="braco" viewBox="0 0 60 200"><circle cx="40" cy="16" r="12" fill="#cfc6ba"/><circle cx="40" cy="16" r="5" fill="#6a6158"/><path d="M40 16 L44 150 L26 178" stroke="#cfc6ba" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="14" y="172" width="20" height="12" rx="2" fill="#e8742a" transform="rotate(-35 24 178)"/></svg></div><p class="bs-nome">Barbearia Bruno Santos</p>
+<p class="sub">Corte, barba e química na Av. Caiapós, no Lustosa, com os discos de vinil na parede. De segunda a quinta com hora marcada; sexta e sábado, por ordem de chegada. Nota 4,8 no Google.</p>
+<p class="status" id="status"><i></i><span>Segunda a sábado</span></p>
+<div class="acoes"><a class="btn cheio" href="https://sites.appbarber.com.br/barbeariabrunosantos-ezrw" target="_blank" rel="noopener">Agendar online</a><a class="btn" href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%20um%20hor%C3%A1rio."><svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.3.6 4.5 1.8 6.4L3 29l7-1.8c1.8 1 3.9 1.5 6 1.5 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.3 10 10.1 5.3 16 5.3s10.7 4.7 10.7 10.5S21.9 26.4 16 26.4zm5.9-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg> Chamar no WhatsApp</a></div>
+</div>
+</header>
+<section class="servicos" id="servicos">
+<h2 class="titulo">Serviços</h2>
+<p class="intro">Os valores da agenda online. Corte e barba têm preço com a equipe e com o Bruno. Toque no serviço e a mensagem pro WhatsApp já vai pronta.</p>
+<div class="grupos"><div class="grupo"><h3>Corte e barba</h3><a href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%3A%20Corte."><span>Corte<small>equipe / Bruno</small></span><b>R$ 50 / R$ 65</b></a><a href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%3A%20Barba."><span>Barba<small>equipe / Bruno</small></span><b>R$ 45 / R$ 60</b></a><a href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%3A%20Corte%20e%20barba."><span>Corte e barba<small>equipe / Bruno</small></span><b>R$ 85 / R$ 125</b></a><a href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%3A%20Corte%20degrad%C3%AA%20navalhado."><span>Corte degradê navalhado<small>40 min</small></span><b>R$ 55</b></a><a href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%3A%20Corte%20na%20tesoura."><span>Corte na tesoura<small>40 min</small></span><b>R$ 55</b></a><a href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%3A%20Corte%20na%20m%C3%A1quina."><span>Corte na máquina<small>20 a 30 min</small></span><b>R$ 30</b></a><a href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%3A%20Barba%20express."><span>Barba express<small>20 min</small></span><b>R$ 20</b></a><a href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%3A%20Pezinho."><span>Pezinho<small>10 min</small></span><b>R$ 20</b></a></div><div class="grupo"><h3>Química e cor</h3><a href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%3A%20Platinado%20/%20nevou."><span>Platinado / nevou<small>60 min</small></span><b>a partir de R$ 150</b></a><a href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%3A%20Luzes."><span>Luzes<small>60 min</small></span><b>a partir de R$ 80</b></a><a href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%3A%20Progressiva."><span>Progressiva<small>40 min</small></span><b>R$ 65</b></a><a href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%3A%20Relaxamento."><span>Relaxamento<small>30 min</small></span><b>R$ 45</b></a><a href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%3A%20Pigmenta%C3%A7%C3%A3o%20cabelo%20ou%20barba."><span>Pigmentação cabelo ou barba<small>30 min</small></span><b>a partir de R$ 25</b></a></div><div class="grupo"><h3>Cuidados</h3><a href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%3A%20Sobrancelha."><span>Sobrancelha<small>10 min</small></span><b>R$ 20</b></a><a href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%3A%20Sobrancelha%20na%20cera%20ou%20pin%C3%A7a."><span>Sobrancelha na cera ou pinça</span><b>R$ 40</b></a><a href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%3A%20Hidrata%C3%A7%C3%A3o%20cabelo%20ou%20barba."><span>Hidratação cabelo ou barba</span><b>a partir de R$ 30</b></a><a href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%3A%20Esfolia%C3%A7%C3%A3o."><span>Esfoliação<small>10 min</small></span><b>R$ 25</b></a><a href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%3A%20Cone%20chin%C3%AAs."><span>Cone chinês<small>20 min</small></span><b>R$ 40</b></a><a href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%3A%20Limpeza%20de%20nariz%20ou%20ouvido."><span>Limpeza de nariz ou ouvido<small>10 min</small></span><b>R$ 20</b></a><a href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%3A%20Escova."><span>Escova<small>10 min</small></span><b>R$ 15</b></a></div></div>
+
+<div class="agenda"><p>De segunda a quinta é com hora marcada: escolha o dia e o profissional na agenda online. Sexta e sábado é por ordem de chegada. Quase todos os serviços têm plano.</p><a class="btn cheio" href="https://sites.appbarber.com.br/barbeariabrunosantos-ezrw" target="_blank" rel="noopener">Abrir a agenda</a></div>
+</section>
+<section class="espaco">
+<div class="texto"><h2 class="titulo">O salão</h2><p>Parede branca com faixa preta e madeira embaixo, os discos de vinil coloridos, poltronas pretas pra esperar, TV, geladeira de bebidas e wi-fi.</p><ul><li>Wi-fi</li><li>TV</li><li>Bebidas geladas</li><li>Plano mensal</li></ul></div>
+<figure><img src="brunosantos-salao.jpg" alt="Salão da Barbearia Bruno Santos com discos de vinil na parede, quadro de preços, poltronas pretas, cadeira de barbeiro e bancada de madeira com espelho" loading="lazy"><figcaption>Os discos na parede</figcaption></figure>
+</section>
+<section class="falam"><h2 class="titulo">4,8 no Google</h2><blockquote>“Local top, ambiente limpo, pessoal preparado e infraestrutura invejável!”<cite>Cliente, no Google</cite></blockquote><blockquote>“Pessoal muito gentil e profissional, ótimos cortes e excelente papo.”<cite>Cliente, no Google</cite></blockquote></section>
+<section class="visita" id="visita">
+<div><h2 class="titulo">Endereço</h2><p class="end">Av. Caiapós, Qd. 73, Lt. 39<br>Lustosa, Cristalina – GO</p>
+<div class="acoes"><a class="btn cheio" href="https://wa.me/5561998410185?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Barbearia%20Bruno%20Santos%20e%20quero%20agendar%20um%20hor%C3%A1rio."><svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.3.6 4.5 1.8 6.4L3 29l7-1.8c1.8 1 3.9 1.5 6 1.5 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4c-1.1-1.7-1.6-3.6-1.6-5.6C5.3 10 10.1 5.3 16 5.3s10.7 4.7 10.7 10.5S21.9 26.4 16 26.4zm5.9-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg> (61) 99841-0185</a><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Barbearia%20Bruno%20Santos%2C%20Av.%20Caiap%C3%B3s%2C%20Cristalina%20GO" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> Como chegar</a></div></div>
+<div><h2 class="titulo">Horário</h2><table aria-label="Horário de funcionamento"><tr><td>Segunda a quinta</td><td>9h às 19h, com hora marcada</td></tr><tr><td>Sexta e sábado</td><td>9h às 19h, por ordem de chegada</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table></div>
+</section>
+<footer>Barbearia Bruno Santos, Cristalina – GO</footer>
+<div class="previa">Prévia feita para a Barbearia Bruno Santos, ainda não publicada</div>
+<script>
+(function(){try{
+ var H=[null, [540, 1140], [540, 1140], [540, 1140], [540, 1140], [540, 1140], [540, 1140]],tz="America/Sao_Paulo";var d=new Date(new Date().toLocaleString('en-US',{timeZone:tz}));var dia=d.getDay(),m=d.getHours()*60+d.getMinutes();
+ var f=function(x){var h=Math.floor(x/60),mi=x%60;return h+'h'+(mi?String(mi).padStart(2,'0'):'')};
+ var nomes=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+ var s=document.getElementById('status'),t=s.querySelector('span'),hoje=H[dia];
+ if(hoje&&m>=hoje[0]&&m<hoje[1]){s.classList.add('aberto');t.textContent='Aberto agora, até as '+f(hoje[1]);return;}
+ if(hoje&&m<hoje[0]){t.textContent='Abre hoje às '+f(hoje[0]);return;}
+ for(var k=1;k<=7;k++){var j=(dia+k)%7;if(H[j]){t.textContent='Fechado agora. Abre '+(k==1?'amanhã':nomes[j])+' às '+f(H[j][0]);return;}}
+}catch(e){}})();
+var nav=document.getElementById('nav');addEventListener('scroll',function(){nav.classList.toggle('solido',scrollY>40)},{passive:true});
+</script>
+
+<script></script>
+</body>
+</html>
